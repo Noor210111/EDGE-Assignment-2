@@ -1,0 +1,154 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #ffffff;
+    color: white;
+}
+
+.all{
+    background-color: #000000;
+    padding: 10px;
+    margin: -10px;
+}
+
+h1 {
+    font-size: 2em;
+    margin: 20px 0;
+}
+
+p {
+    font-size: 1.2em;
+}
+
+.plan-container, .review-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 20px auto;
+    padding-top: 10px;
+    padding-bottom: 20px;
+    background-color: #000000;
+}
+
+.plan{
+    background: #222;
+    padding: 20px;
+    border-radius: 10px;
+    width: 250px;
+    text-align: left;
+    border: 2px solid rgb(145, 145, 145);
+}
+
+.review-card {
+    background: #222;
+    padding: 20px;
+    border-radius: 10px;
+    width: 250px;
+    text-align: center;
+    border: 2px solid rgb(145, 145, 145);
+}
+
+.plan ul {
+    list-style: none;
+    padding: 0;
+}
+
+.plan li {
+    margin: 10px 0;
+}
+
+button {
+    background: rgb(255, 94, 0);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: rgb(139, 56, 0);
+}
+
+.rateimg {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 2px solid rgb(215, 25, 0);
+}
+
+.ratestar {
+    max-width: 20px;
+    height: auto;
+}
+
+hr {
+    margin: 30px auto;
+    width: 80%;
+    border: 1px solid #555;
+}
+
+table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #444;
+}
+
+td{
+    text-align: left;
+}
+
+th {
+    background: #e0e0e0;
+}
+
+.tr1
+{
+    background: #f5f5f5;
+}
+
+.fnt{
+    font-size: smaller;
+    color: #b2b2b2;
+}
+
+.check{
+        height: 17px;
+}
+
+.dlr_clr{
+    color: #d3520c;
+}
+
+.payment-history{
+    padding-top: 10px;
+    padding-bottom: 5px;
+    background: #ffffff;
+    color: #111;
+    margin: 10px;
+}
+
+.payment-history h1{
+    color: #a30764;
+}
+
+hr {
+    width: 100%;
+    margin-top: -10px;
+    margin-bottom: -10px;
+    border: 1.5px solid white;
+    text-align: left;
+}
+
+.reviews h3{
+    font-size: 20px;
+}
+
+.psz{
+    font-size: 15px;
+}
